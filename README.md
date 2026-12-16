@@ -11,7 +11,7 @@ Build strong problem-solving skills and be ready for product-based company inter
 | #  | Topic           | Solved | Status      |
 |----|-----------------|--------|-------------|
 | 1  | Arrays          | 0      | In progress |
-| 2  | Recursion       | 0      | Not started |
+| 2 | Recursion | 1 | In progress |
 | 3  | Sorting         | 0      | Not started |
 | 4  | Binary Search   | 0      | Not started |
 | 5  | Strings         | 0      | Not started |
